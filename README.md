@@ -12,7 +12,7 @@ Desenvolvo APIs REST, dashboards, sites e automações.
 
 <table>
   <tr><td><b>Linguagens</b></td><td>Java &nbsp;/&nbsp; TypeScript &nbsp;/&nbsp; JavaScript &nbsp;/&nbsp; Python &nbsp;</td></tr>
-  <tr><td><b>Back-end</b></td><td>Spring Boot &nbsp;/&nbsp; Node.js &nbsp;/&nbsp; Bun &nbsp;/&nbsp; NestJS &nbsp;/&nbsp; Fastify / Express / &nbsp; APIs REST &nbsp;</td></tr>
+  <tr><td><b>Back-end</b></td><td>Spring Boot &nbsp;/&nbsp; Node.js &nbsp;/&nbsp; Bun &nbsp;/&nbsp; NestJS &nbsp;/&nbsp; Fastify / Express /&nbsp; APIs REST &nbsp;</td></tr>
   <tr><td><b>Front-end</b></td><td>Vue &nbsp;/&nbsp; React &nbsp;/&nbsp; Angular &nbsp;/&nbsp; Next &nbsp;</td></tr>
   <tr><td><b>Bots</b></td><td>Kim Bot</td></tr>
   <tr><td><b>Bancos</b></td><td>MySQL &nbsp;/&nbsp; MongoDB &nbsp;/&nbsp; Redis</td></tr>
